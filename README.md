@@ -6,9 +6,10 @@ Group that hosts the code from EVERYFISH project that will eventually be made op
  
 ## Repositories
  
+# EVERYFISH
+
 | Repository | Description |
 |------------|-------------|
-| Fish Segmentation | ... |
-| Fish Species Estimation | ... |
-| Continuous Learning | ... |
-| Synthetic Dataset Generator | ... |
+| [fish-species-estimation](https://github.com/Norwegian-marine-datacentre/fish-species-estimation) | Fish species-segmentation](https://github.com/Norwegianish-segmentation | Fish segmentation models |
+| [ttps://github.com/Norwegian-marine-datacentre/continuous-learning | Continuous learning framework |
+| [synthetic-dataset-generator](https://github.com/Norwegian-marine-datacentre Synthetic dataset generation |
