@@ -6,10 +6,9 @@ Group that hosts the code from EVERYFISH project that will eventually be made op
  
 ## Repositories
  
-# EVERYFISH
-
 | Repository | Description |
 |------------|-------------|
-| [fish-species-estimation](https://github.com/Norwegian-marine-datacentre/fish-species-estimation) | Fish species-segmentation](https://github.com/Norwegianish-segmentation | Fish segmentation models |
-| [ttps://github.com/Norwegian-marine-datacentre/continuous-learning | Continuous learning framework |
-| [synthetic-dataset-generator](https://github.com/Norwegian-marine-datacentre Synthetic dataset generation |
+| [Fish Species Estimation](https://github.com/Norwegian-marine-datacentre/fish-species-estimation) | Fish species estimation |
+| [Fish Segmentation](https://github.com/Norwegian-marine-datacentre/fish-segmentation) | Fish segmentation workflows and models |
+| [Continuous Learning](https://github.com/Norwegian-marine-datacentre/continuous-learning.git) | This repository addresses the limitations of closed-set fish classification by evaluating open-set recognition methods that can identify both known and previously unseen fish species, enabling more accurate catch monitoring and facilitating future model improvement. |
+| [Synthetic Dataset Generator](https://github.com/Norwegian-marine-datacentre/synthetic-dataset-generator.git) | A Python library for generating 'synthetic' (composited) imagery for training and testing AI models targeting fisheries REM video surveilance applications. | 
